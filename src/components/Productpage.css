@@ -1,0 +1,144 @@
+
+/* Base layout (mobile-first, stacked) */
+.product-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+/* On larger screens, switch to two-column */
+@media (min-width: 1024px) {
+  .product-page {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .left-section,
+  .right-section {
+    flex: 1;
+  }
+
+  .left-section {
+    max-width: 40%;
+  }
+
+  .right-section {
+    max-width: 50%;
+    padding-left: 2rem;
+  }
+}
+
+/* Rows for thumbnails */
+.row {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.row img {
+  width: 50%;
+  max-width: 48%;
+  border-radius: 8px;
+}
+
+/* Images */
+.main-img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.big-img {
+  width: 100%;
+  margin: 1rem 0;
+  border-radius: 8px;
+}
+
+/* Headings */
+.main-heading {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.sub-heading {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #666;
+}
+
+/* Paragraphs */
+.paragraph-container {
+  margin-bottom: 2rem;
+}
+
+.para-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  display: flex;
+  flex-direction: row;
+}
+
+/* Logos and product images */
+.company-logos,
+.product-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.company-logos img,
+.product-images img {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Purchase buttons */
+.purchase-options {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.btn-primary,
+.btn-secondary {
+  flex: 1;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: #fbbf24; /* yellow */
+  color: #000;
+}
+
+.btn-secondary {
+  background: #fff;
+  border: 2px solid #ccc;
+  color: #333;
+}
+
+/* Payment methods */
+.payment-methods {
+  display: flex;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.payment-methods img {
+  width: 60px;
+  height: auto;
+}
+
+/* Full photo */
+.full-photo img {
+  width: 100%;
+  border-radius: 8px;
+}
